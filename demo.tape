@@ -20,7 +20,7 @@ Set Margin 20
 
 # Initialization
 Hide
-Type "source .venv/Scripts/activate 2>/dev/null || . .venv/bin/activate 2>/dev/null || true"
+Type 'export PATH="$PWD/.venv/Scripts:$PWD/.venv/bin:$PATH"'
 Enter
 Type "export PS1='$ '"
 Enter
