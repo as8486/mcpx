@@ -1,4 +1,4 @@
-# mcpx 🔌
+# mcpx
 
 <div align="center">
 
@@ -11,9 +11,9 @@
   ╚═╝     ╚═╝ ╚═════╝╚═╝     ╚═╝  ╚═╝
 ```
 
-### **The Developer-First Package Manager for Model Context Protocol (MCP)**
+### A simple CLI package manager for MCP servers
 
-*Discover, install, and manage MCP servers across Claude Desktop, Cursor, VS Code, and Windsurf in one command.*
+*Search, install, and sync MCP servers across Claude Desktop, Cursor, VS Code, Windsurf, Antigravity, and more without editing JSON by hand.*
 
 [![PyPI Version](https://img.shields.io/badge/pypi-v0.1.0-blue.svg?style=flat-square)](https://pypi.org/project/mcpx/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
@@ -29,16 +29,16 @@
 
 ---
 
-## ⚡ Why mcpx?
+## Why I built this
 
-Adding MCP servers to your AI coding agents today is painful:
-- ❌ Manually hunting down GitHub repos and npm package names.
-- ❌ Copy-pasting verbose JSON blobs into `claude_desktop_config.json`, `~/.cursor/mcp.json`, or `.vscode/settings.json`.
-- ❌ Messing up syntax and crashing your IDE.
-- ❌ Storing API keys in plain-text config files without secret masking.
-- ❌ Having to reconfigure every server separately for every new agent you try.
+Setting up MCP servers right now is kind of annoying:
+- Hunting down GitHub repos and npm/PyPI package names by hand.
+- Copy-pasting JSON blobs into `claude_desktop_config.json`, `~/.cursor/mcp.json`, or `.vscode/settings.json`.
+- Missing one comma and breaking your IDE config.
+- Leaving API keys sitting in plaintext config files.
+- Having to reconfigure every server seperately whenever you switch editors or agents.
 
-**`mcpx` fixes this completely.** Think `brew` or `npm`, but for Model Context Protocol.
+**`mcpx` handles all of this from one CLI.** Basically `brew` or `npm`, but for MCP.
 
 | Feature | Without mcpx | With `mcpx` |
 |---|---|---|
@@ -51,7 +51,7 @@ Adding MCP servers to your AI coding agents today is painful:
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install `mcpx`
 ```bash
@@ -96,7 +96,7 @@ mcpx export cursor > ~/.cursor/mcp.json
 
 ---
 
-## 🖥️ Terminal Experience
+## Demo
 
 ```
 $ mcpx search github
@@ -125,7 +125,7 @@ $ mcpx list
 
 ---
 
-## 📖 Command Reference
+## Commands
 
 ### `mcpx search [QUERY]`
 Fuzzy search the registry by name, description, tags, category, or exposed tools.
@@ -353,7 +353,7 @@ Output machine-readable `SKILL.md` format designed for AI coding agents.
 mcpx skill                              # Output agent-ingestible skill definition
 ```
 
-### 🌐 GitHub Pages Web Catalog (`docs/index.html`)
+### Web Catalog (`docs/index.html`)
 Browse and search the curated MCP server catalog visually in any browser via `docs/index.html` (ready for GitHub Pages). Regenerate after updating `registry/servers.json`:
 ```bash
 python scripts/build_catalog.py
@@ -361,7 +361,7 @@ python scripts/build_catalog.py
 
 ---
 
-## 📦 Curated Seed Catalog (20 Built-In Servers)
+## Built-in Server Catalog (20 Servers)
 
 `mcpx` comes pre-seeded with 20 official and community-curated servers:
 
@@ -390,7 +390,7 @@ python scripts/build_catalog.py
 
 ---
 
-## 🤝 Contributing Your MCP Server
+## Adding Your Own Server
 
 Adding your MCP server to `mcpx` takes less than 3 minutes:
 
@@ -423,16 +423,16 @@ pytest tests/test_registry_search.py
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] **v0.1.0**: Core CLI, curated registry of 20 servers, weighted fuzzy search, atomic config management, multi-agent exporter suite.
-- [ ] **v0.2.0**: `mcpx context compress` — intelligent token-saving context window compressor for agent prompts.
-- [ ] **v0.3.0**: `mcpx memory` — persistent cross-session SQLite memory bridge for coding agents.
-- [ ] **v0.4.0**: `mcpx audit` — automated security scanner auditing permissions and dependencies of installed MCP servers.
+- [ ] **v0.2.0**: `mcpx context compress` — context window compressor for agent prompts.
+- [ ] **v0.3.0**: `mcpx memory` — persistant cross-session SQLite memory bridge.
+- [ ] **v0.4.0**: `mcpx audit` — security scanner to audit permissions and dependencies of installed servers.
 
 ---
 
 
-## 📄 License
+## License
 
 MIT License. See [LICENSE](LICENSE) for details.
