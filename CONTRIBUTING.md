@@ -6,7 +6,7 @@ Thank you for contributing to mcpx! We welcome bug reports, documentation improv
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/mcpx-project/mcpx.git
+   git clone https://github.com/as8486/mcpx.git
    cd mcpx
    ```
 

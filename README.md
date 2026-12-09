@@ -18,7 +18,7 @@
 [![PyPI Version](https://img.shields.io/badge/pypi-v0.1.0-blue.svg?style=flat-square)](https://pypi.org/project/mcpx/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Python: 3.9+](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-brightgreen.svg?style=flat-square)](https://python.org)
-[![Tests: Passing](https://img.shields.io/badge/tests-passing%20(100%25)-success.svg?style=flat-square)](https://github.com/mcpx-project/mcpx)
+[![Tests: Passing](https://img.shields.io/badge/tests-passing%20(100%25)-success.svg?style=flat-square)](https://github.com/as8486/mcpx)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg?style=flat-square)](CONTRIBUTING.md)
 
 <p align="center">

@@ -52,10 +52,10 @@ dev = [
 mcpx = "mcpx.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/mcpx-project/mcpx"
-Repository = "https://github.com/mcpx-project/mcpx"
-Documentation = "https://github.com/mcpx-project/mcpx#readme"
-Issues = "https://github.com/mcpx-project/mcpx/issues"
+Homepage = "https://github.com/as8486/mcpx"
+Repository = "https://github.com/as8486/mcpx"
+Documentation = "https://github.com/as8486/mcpx#readme"
+Issues = "https://github.com/as8486/mcpx/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["mcpx"]

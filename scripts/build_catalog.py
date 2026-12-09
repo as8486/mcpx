@@ -355,7 +355,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <main id="catalog-grid" class="grid"></main>
 
     <footer>
-      Generated from <code>registry/servers.json</code> · <a href="https://github.com/mcpx-project/mcpx">mcpx on GitHub</a> · MIT License
+      Generated from <code>registry/servers.json</code> · <a href="https://github.com/as8486/mcpx">mcpx on GitHub</a> · MIT License
     </footer>
   </div>
 
