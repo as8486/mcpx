@@ -6,7 +6,7 @@
 
 Output assets/demo.gif
 
-Set Shell "bash"
+Set Shell "powershell"
 Set FontSize 15
 Set Width 1200
 Set Height 760
@@ -20,11 +20,11 @@ Set Margin 20
 
 # Initialization
 Hide
-Type 'export PATH="$PWD/.venv/Scripts:$PWD/.venv/bin:$PATH"'
+Type '$env:Path = "$PWD\.venv\Scripts;$env:Path"'
 Enter
-Type "export PS1='$ '"
+Type 'function prompt { "$ " }'
 Enter
-Type "clear"
+Type "cls"
 Enter
 Sleep 500ms
 Show
