@@ -55,9 +55,9 @@ Setting up MCP servers right now is kind of annoying:
 
 ### 1. Install `mcpx`
 ```bash
-pip install mcpx
+pip install git+https://github.com/as8486/mcpx.git
 # or with uv (recommended):
-uv tool install mcpx
+uv tool install git+https://github.com/as8486/mcpx.git
 ```
 
 ### 2. Search Curated Registry
