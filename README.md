@@ -20,7 +20,7 @@
 [![Python: 3.9+](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-brightgreen.svg?style=flat-square)](https://python.org)
 [![Tests: Passing](https://img.shields.io/badge/tests-passing%20(100%25)-success.svg?style=flat-square)](https://github.com/as8486/mcpx)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg?style=flat-square)](CONTRIBUTING.md)
-[![M8ven Score](https://m8ven.ai/badge/mcp/as8486-mcpx-cha8th?v=39e21d292c29f719195389378a4f9709)](https://m8ven.ai/mcp/as8486-mcpx-cha8th?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/as8486-mcpx-cha8th?v=39e21d292c29f719195309378a4f9709)](https://m8ven.ai/mcp/as8486-mcpx-cha8th?s=readme)
 
 <p align="center">
   <img src="assets/demo.gif" alt="mcpx Terminal Demo" width="920">
